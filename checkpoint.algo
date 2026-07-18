@@ -1,0 +1,43 @@
+ALGORITHM chaine de characthères
+VAR
+    nbr_mot: INTEGER
+    nbr_cara: INTEGER
+    nbr_voy: INTEGER
+    i: INTEGER
+    Ch: STRING
+BEGIN
+    write("donner une chaine : ")
+    Ch := read ()
+    occ-a := 0
+    occ-e := 0
+    occ-i := 0
+    occ-o := 0
+    occ-u := 0
+    occ-y := 0
+    i := 0
+    WHILE (Ch[i]==".") DO
+    IF (Ch[i]=="a") THEN
+        occ-a:= occ-a +1
+    END_IF
+    IF (Ch[i]=="e") THEN
+        occ-e:= occ-e +1
+    END_IF
+    IF (Ch[i]=="i") THEN
+        occ-i:= occ-i +1
+    END_IF
+    IF (Ch[i]=="o") THEN
+        occ-o:= occ-o +1
+    END_IF
+    IF (Ch[i]=="u") THEN
+        occ-u:= occ-u +1
+    END_IF
+    IF (Ch[i]=="y") THEN
+        occ-y:= occ-y +1
+    END_IF
+    IF (Ch[i]==" ") THEN
+            nbr_mot:= nbr_mot+1
+        END_IF
+            nbr_cara:=[i]
+    END_WHILE
+    nbr_voy := occ-i+occ-a+occ-u+occ-y+occ-e+occ-o
+END
